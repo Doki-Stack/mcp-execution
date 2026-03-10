@@ -1,0 +1,9 @@
+[package]
+name = "mcp-execution"
+version = "0.1.0"
+edition = "2021"
+description = "Execution MCP server (Rust) — Terraform/Ansible execution, state management, Vault"
+license = "Apache-2.0"
+repository = "https://github.com/Doki-Stack/mcp-execution"
+
+[dependencies]
